@@ -18,11 +18,11 @@ A modern, client-side Excel to JSON converter built with Next.js 15, featuring a
 - [Usage](#usage)
 - [Project Structure](#project-structure)
 - [API Reference](#api-reference)
-- [Contributing](#contributing)
-- [License](#license)
 - [Acknowledgments](#acknowledgments)
 - [Contact](#contact)
 - [Project Status](#project-status)
+<!-- - [Contributing](#contributing)
+- [License](#license) -->
 
 ## Project Overview
 
@@ -281,7 +281,7 @@ convert-desk/
 └── docs/ # Documentation assets
 ```
 
-## API Reference
+<!-- ## API Reference -->
 <!-- 
 ### Core Services
 
@@ -386,7 +386,7 @@ We welcome contributions from the community! Here's how you can help:
    - Reference related issues
    - Provide a detailed description of changes -->
 
-### Code of Conduct
+<!-- ### Code of Conduct
 
 This project follows the [Contributor Covenant Code of Conduct](CODE_OF_CONDUCT.md). By participating, you agree to uphold this code. Please report unacceptable behavior to [maintainer@example.com].
 
@@ -395,9 +395,9 @@ This project follows the [Contributor Covenant Code of Conduct](CODE_OF_CONDUCT.
 - **Commit Messages**: Use conventional commits format
 - **Branch Naming**: Use `feature/`, `bugfix/`, or `hotfix/` prefixes
 - **Code Style**: Follow the ESLint configuration
-- **Testing**: Add tests for new features and bug fixes
+- **Testing**: Add tests for new features and bug fixes -->
 
-## License
+<!-- ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
@@ -423,7 +423,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-```
+``` -->
 
 ## Acknowledgments
 
@@ -444,11 +444,11 @@ SOFTWARE.
 ### Contributors
 
 - **PankajKumar Yadav** - Project creator and maintainer
-- **Community Contributors** - Thank you to all who have contributed!
+<!-- - **Community Contributors** - Thank you to all who have contributed! -->
 
-### Special Thanks
+<!-- ### Special Thanks -->
 
-- **Open Source Community** - For the amazing tools and libraries
+<!-- - **Open Source Community** - For the amazing tools and libraries -->
 <!-- - **Beta Testers** - For feedback and bug reports
 - **Documentation Contributors** - For improving project documentation -->
 
@@ -465,8 +465,8 @@ SOFTWARE.
 ### Project Links
 
 - **Repository**: [https://github.com/pankaj-kumar-yadav/convert-desk](https://github.com/pankaj-kumar-yadav/convert-desk)
-- **Live Demo**: [https://convert-desk.vercel.app](https://convert-desk.vercel.app)
-- **Issues**: [https://github.com/pankaj-kumar-yadav/convert-desk/issues](https://github.com/pankaj-kumar-yadav/convert-desk/issues)
+<!-- - **Live Demo**: [https://convert-desk.vercel.app](https://convert-desk.vercel.app) -->
+<!-- - **Issues**: [https://github.com/pankaj-kumar-yadav/convert-desk/issues](https://github.com/pankaj-kumar-yadav/convert-desk/issues) -->
 <!-- - **Documentation**: [https://docs.xlsx-to-json-converter.com](https://docs.xlsx-to-json-converter.com) -->
 
 <!-- ### Community
