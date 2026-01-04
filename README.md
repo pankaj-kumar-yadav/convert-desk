@@ -82,7 +82,7 @@ Traditional Excel to JSON converters often require uploading sensitive data to e
 - **Accessibility**: WCAG compliant with keyboard navigation support
 - **Performance Optimized**: Efficient rendering for large datasets
 
-## Technologies Used
+<!-- ## Technologies Used
 
 ### Frontend Framework
 
@@ -107,7 +107,7 @@ Traditional Excel to JSON converters often require uploading sensitive data to e
 
 - **ESLint** - Code linting
 - **Autoprefixer** - CSS vendor prefixing
-- **PostCSS** - CSS processing
+- **PostCSS** - CSS processing -->
 
 ## Installation
 
@@ -166,7 +166,7 @@ npm run build
 npm run start
 ```
 
-### Environment Variables
+<!-- ### Environment Variables
 
 Create a `.env.local` file in the root directory (optional):
 
@@ -175,7 +175,7 @@ Create a `.env.local` file in the root directory (optional):
 # Optional: Analytics or monitoring services
 
 NEXT_PUBLIC_ANALYTICS_ID=your_analytics_id
-```
+``` -->
 
 ## Usage
 
@@ -246,40 +246,6 @@ _Advanced key mapping with drag-and-drop_
 
 ![Conversion Results](/public/doc/images/conversion-results.png)
 _JSON output with copy and download options_
-
-## Project Structure
-
-```
-convert-desk/
-├── app/ # Next.js App Router
-│ ├── converter/ # Converter page
-│ ├── dashboard/ # Dashboard page
-│ ├── globals.css # Global styles
-│ ├── layout.tsx # Root layout
-│ └── page.tsx # Home page
-├── components/ # React components
-│ ├── ui/ # shadcn/ui components
-│ ├── advanced-settings.tsx # Row range settings
-│ ├── excel-preview.tsx # Excel data preview
-│ ├── file-uploader.tsx # File upload component
-│ ├── key-mapping.tsx # Mapping configuration
-│ └── ... # Other components
-├── hooks/ # Custom React hooks
-│ ├── use-excel-parser.ts # Excel parsing logic
-│ ├── use-conversion.ts # Conversion logic
-│ ├── use-mappings.ts # Mapping management
-│ └── ... # Other hooks
-├── services/ # Business logic services
-│ ├── excel-service.ts # Excel processing
-│ ├── conversion-service.ts # Data conversion
-│ └── storage-service.ts # Local storage management
-├── types/ # TypeScript type definitions
-│ └── index.ts # Main type definitions
-├── lib/ # Utility functions
-│ └── utils.ts # Common utilities
-├── public/ # Static assets
-└── docs/ # Documentation assets
-```
 
 <!-- ## API Reference -->
 <!-- 
@@ -425,25 +391,15 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ``` -->
 
-## Acknowledgments
-
-### Libraries and Frameworks
-
-- **Next.js Team** - For the amazing React framework
-- **Vercel** - For hosting and deployment platform
-- **shadcn** - For the beautiful UI component library
-- **SheetJS** - For Excel file processing capabilities
-- **Tailwind CSS** - For the utility-first CSS framework
-
 <!-- ### Design Inspiration
 
 - **Linear** - For clean, modern interface design
 - **Figma** - For design system inspiration
 - **Dribbble Community** - For UI/UX inspiration -->
 
-### Contributors
+<!-- ### Contributors -->
 
-- **PankajKumar Yadav** - Project creator and maintainer
+<!-- - **PankajKumar Yadav** - Project creator and maintainer -->
 <!-- - **Community Contributors** - Thank you to all who have contributed! -->
 
 <!-- ### Special Thanks -->

@@ -1,1 +1,1 @@
-export const appName = "Convert Desk";
+export const APP_NAME = "Convert Desk";
